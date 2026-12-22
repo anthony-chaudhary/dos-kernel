@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=75.0"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -18,7 +18,8 @@ description = "Dispatch Operating System — the domain-free trust substrate for
 # pinned by tests/test_readme_assembly.py::test_readme_targets_are_absolute.
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 authors = [{ name = "Anthony Chaudhary" }]
 keywords = [
     "agents", "ai-agents", "llm", "multi-agent", "agent-orchestration",
@@ -33,7 +34,6 @@ keywords = [
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",

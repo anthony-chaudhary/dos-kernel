@@ -10,7 +10,7 @@
 
 DOS works on any plain git repository with zero configuration: no plan files,
 no database, no API key, no LLM. The kernel is deterministic Python 3.11+ with
-one runtime dependency (PyYAML), MIT-licensed. It is a referee, not an
+one runtime dependency (PyYAML), MITNC-1.0 licensed. It is a referee, not an
 orchestrator — it runs beside whatever already drives your agents. Enforcement
 hooks ship for Claude Code, Cursor, Codex, Gemini CLI, Antigravity, and Claude
 Cowork (`dos init --hooks <host>`); an MCP server (`dos-mcp`) serves the same

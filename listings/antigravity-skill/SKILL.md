@@ -10,7 +10,7 @@ date_added: "2026-06-12"
 author: anthony-chaudhary
 tags: [verification, git, ai-agents, trust, quality-gate]
 tools: [claude, cursor, gemini]
-license: "MIT"
+license: "LicenseRef-MITNC-1.0"
 license_source: "https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE"
 ---
 

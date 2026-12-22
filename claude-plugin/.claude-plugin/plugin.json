@@ -9,7 +9,7 @@
   },
   "homepage": "https://github.com/anthony-chaudhary/dos-kernel",
   "repository": "https://github.com/anthony-chaudhary/dos-kernel",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": [
     "agents", "multi-agent", "orchestration", "trust", "verification",
     "mcp", "hooks", "leases", "oracle", "dispatch"

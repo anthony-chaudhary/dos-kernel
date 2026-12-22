@@ -13,7 +13,7 @@
 [![CI](https://github.com/anthony-chaudhary/dos-kernel/actions/workflows/ci.yml/badge.svg)](https://github.com/anthony-chaudhary/dos-kernel/actions/workflows/ci.yml)
 [![verified by DOS](https://github.com/anthony-chaudhary/dos-kernel/actions/workflows/dos-gate.yml/badge.svg)](https://github.com/anthony-chaudhary/dos-kernel/actions/workflows/dos-gate.yml)
 [![commit-claims](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fanthony-chaudhary%2Fdos-kernel%2Fmaster%2Fdocs%2Fscoreboard%2Fanthony-chaudhary%2Fdos-kernel%2Fbadge.json)](https://github.com/anthony-chaudhary/dos-kernel/blob/master/docs/scoreboard/methodology.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE)
 
 > 📊 **See it run on real repos:** the **[scoreboard](https://anthony-chaudhary.github.io/dos-kernel/scoreboard/)**
 > scores 15 popular AI-built repos (roborev, open-interpreter, crewAI, autogen, …)
@@ -85,7 +85,7 @@ it never guesses.
 | **Read or change DOS itself** | Clone this repository and use the contributor install; most users do not need the source clone. |
 
 <sub>**v0.30.0** · 5,600+ tests · CI: Python 3.11–3.13 on Linux + a Windows 3.13
-smoke run · the only runtime dependency is **PyYAML** · **MIT**.</sub>
+smoke run · the only runtime dependency is **PyYAML** · **MITNC-1.0**.</sub>
 
 > 🧭 **Where to go next:** the [why & evidence](https://github.com/anthony-chaudhary/dos-kernel/blob/master/docs/guide/why-a-referee.md) (plain-words story, the 20-lines-of-bash answer, what's proven),
 > [wire it into your stack](https://github.com/anthony-chaudhary/dos-kernel/blob/master/docs/guide/wire-it-in.md) (MCP · hooks · install), the
@@ -360,7 +360,7 @@ preparation. Until the arXiv ID lands, cite the repository:
 
 ## License
 
-MIT — see [LICENSE](https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE, source-available) — see [LICENSE](https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE).
 
 <!-- The marker below is the official MCP Registry's PyPI ownership proof: the
      registry only accepts a server.json naming the `dos-kernel` PyPI package if

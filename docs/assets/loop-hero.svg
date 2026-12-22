@@ -278,6 +278,6 @@
       <tspan class="accent">git</tspan>, <tspan class="accent">the file tree</tspan>, <tspan class="accent">the clock</tspan> &#8212; never the narration.</text>
     <text x="1140" y="595" text-anchor="end" class="mono" font-size="11.5">
       <tspan class="ship">verify</tspan> <tspan class="faint">&#183;</tspan> <tspan class="accent">liveness</tspan> <tspan class="faint">&#183;</tspan> <tspan class="steer">arbitrate</tspan> <tspan class="faint">&#183;</tspan> <tspan class="claim">refuse</tspan></text>
-    <text x="1140" y="611" text-anchor="end" class="faint mono" font-size="10.5">pip install dos-kernel &#183; MIT</text>
+    <text x="1140" y="611" text-anchor="end" class="faint mono" font-size="10.5">pip install dos-kernel &#183; MITNC-1.0</text>
   </g>
 </svg>

@@ -32,7 +32,7 @@ preparation. Until the arXiv ID lands, cite the repository:
 
 ## License
 
-MIT — see [LICENSE](https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE, source-available) — see [LICENSE](https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE).
 
 <!-- The marker below is the official MCP Registry's PyPI ownership proof: the
      registry only accepts a server.json naming the `dos-kernel` PyPI package if

@@ -14,7 +14,7 @@ the model authored. DOS ships this as the `citation-resolve` MCP tool. It checks
 that the citation resolves to a real reporter cluster, that the cluster's case
 *name* matches the claimed parties (a real slot with a different case is a known
 fabrication pattern), and, where the opinion text is available, that the quoted
-holding is actually in it. MIT-licensed, no per-check fee, and you can read
+holding is actually in it. MITNC-1.0 licensed, no per-check fee, and you can read
 exactly how the verdict is reached.
 
 ## The evidence

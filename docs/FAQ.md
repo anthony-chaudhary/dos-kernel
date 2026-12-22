@@ -81,7 +81,7 @@ referees fleets of autonomous AI agents working on shared state. Its one-line
 job: catch your agents when they lie about what they shipped. It treats every
 agent statement as a claim, not a fact, and hands back verdicts read from
 ground truth (git history, the file tree, a clock, a CI status). The PyPI
-distribution is `dos-kernel`; the import name is `dos`; it is MIT-licensed
+distribution is `dos-kernel`; the import name is `dos`; it is MITNC-1.0 licensed
 Python 3.11+ with one runtime dependency (PyYAML).
 
 ## How do I install DOS?

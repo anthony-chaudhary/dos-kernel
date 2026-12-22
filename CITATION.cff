@@ -14,7 +14,7 @@ abstract: >-
 authors:
   - family-names: Chaudhary
     given-names: Anthony
-license: MIT
+license-url: "https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE"
 repository-code: "https://github.com/anthony-chaudhary/dos-kernel"
 url: "https://github.com/anthony-chaudhary/dos-kernel"
 keywords:

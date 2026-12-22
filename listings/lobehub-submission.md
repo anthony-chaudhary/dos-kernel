@@ -49,7 +49,7 @@ https://github.com/anthony-chaudhary/dos-kernel
 | **Name** | `DOS — the trust substrate for agent fleets` |
 | **Author / Publisher** | `Anthony Chaudhary` |
 | **Homepage** | `https://pypi.org/project/dos-kernel/` |
-| **License** | `MIT` |
+| **License** | `LicenseRef-MITNC-1.0` |
 | **Description (short)** | Verify what agents actually shipped, arbitrate file collisions, refuse with structured reasons — a domain-free trust substrate for fleets of autonomous coding agents. |
 | **Tags** | `agents`, `git`, `verification`, `code-review`, `multi-agent`, `developer-tools`, `ci`, `trust` |
 
@@ -84,7 +84,7 @@ Paste this as the **one-click install / config JSON**:
 | Has README | ✅ <https://github.com/anthony-chaudhary/dos-kernel/blob/master/README.md> |
 | Provides ≥1 installation method | ✅ `uvx "dos-kernel[mcp]"` (stdio) + `pip install dos-kernel[mcp]` |
 | Has ≥1 Skill (Tool) | ✅ 9 tools (listed below) |
-| Has LICENSE | ✅ MIT |
+| Has LICENSE | ✅ MITNC-1.0 |
 | In the official MCP Registry | ✅ `io.github.anthony-chaudhary/dos-kernel`, status `active` |
 | Includes Prompts | ❌ Tools-only server |
 | Includes Resources | ❌ Tools-only server |
@@ -120,7 +120,7 @@ Index our GitHub repository:
 - **Repo**: https://github.com/anthony-chaudhary/dos-kernel
 - **Name**: DOS — the trust substrate for agent fleets
 - **Publisher**: Anthony Chaudhary
-- **License**: MIT
+- **License**: MITNC-1.0 (`LicenseRef-MITNC-1.0`)
 - **Official MCP Registry entry**: `io.github.anthony-chaudhary/dos-kernel` — https://registry.modelcontextprotocol.io/v0/servers?search=dos-kernel (status `active`)
 
 **What it does**
@@ -156,7 +156,7 @@ Quality checklist:
 | Has README | ✅ https://github.com/anthony-chaudhary/dos-kernel/blob/master/README.md |
 | Provides ≥1 installation method | ✅ uvx + pip |
 | Has ≥1 Skill (Tool) | ✅ 9 tools |
-| Has LICENSE | ✅ MIT |
+| Has LICENSE | ✅ MITNC-1.0 |
 | In the official MCP Registry | ✅ `io.github.anthony-chaudhary/dos-kernel` (active) |
 | Includes Prompts | ❌ Tools-only |
 | Includes Resources | ❌ Tools-only |
