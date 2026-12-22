@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DOS Kernel — catch AI agents lying about what they shipped</title>
-  <meta name="description" content="DOS (dos-kernel) is a small open-source trust kernel for AI coding agents: verify what actually shipped from git evidence, arbitrate file collisions between parallel agents, refuse with structured reasons. Python, MIT.">
+  <meta name="description" content="DOS (dos-kernel) is a small source-available trust kernel for AI coding agents: verify what actually shipped from git evidence, arbitrate file collisions between parallel agents, refuse with structured reasons. Python, MITNC-1.0.">
   <meta name="google-site-verification" content="we7ls6Qi88ADuJ9F8fqjnLqKRn1d5CKZo139HmcCMxY">
   <link rel="canonical" href="https://anthony-chaudhary.github.io/dos-kernel/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="DOS Kernel — catch AI agents lying about what they shipped">
-  <meta property="og:description" content="A small open-source trust kernel for AI coding agents: verify work from git evidence instead of agent self-reports, arbitrate parallel agents on one repo, refuse with structured reasons.">
+  <meta property="og:description" content="A small source-available trust kernel for AI coding agents: verify work from git evidence instead of agent self-reports, arbitrate parallel agents on one repo, refuse with structured reasons.">
   <meta property="og:url" content="https://anthony-chaudhary.github.io/dos-kernel/">
   <meta property="og:image" content="https://opengraph.githubassets.com/1/anthony-chaudhary/dos-kernel">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="DOS Kernel — catch AI agents lying about what they shipped">
-  <meta name="twitter:description" content="Verify AI agent work from git evidence, not self-reports. Arbitrate parallel agents on one repo. Open source, Python, MIT.">
+  <meta name="twitter:description" content="Verify AI agent work from git evidence, not self-reports. Arbitrate parallel agents on one repo. Source-available, Python, MITNC-1.0.">
   <meta name="twitter:image" content="https://opengraph.githubassets.com/1/anthony-chaudhary/dos-kernel">
   <script type="application/ld+json">
   {
@@ -90,7 +90,7 @@ dos quickstart        <span class="dim"># stages an agent lying about a commit �
   <pre><code>dos verify AUTH AUTH1 <span class="dim">#</span> <span class="ok">SHIPPED</span>      AUTH AUTH1 e62f74d  <span class="dim">(exit 0)</span>
 dos verify AUTH AUTH2 <span class="dim">#</span> <span class="no">NOT_SHIPPED</span>  AUTH AUTH2          <span class="dim">(exit 1)</span></code></pre>
   <p>Works on a plain git repo with zero config. One small Python package; the
-  only runtime dependency is PyYAML. MIT licensed.</p>
+  only runtime dependency is PyYAML. MITNC-1.0 licensed.</p>
 
   <h2>What it answers</h2>
   <ul>
@@ -136,8 +136,8 @@ dos verify AUTH AUTH2 <span class="dim">#</span> <span class="no">NOT_SHIPPED</s
   </ul>
 
   <footer>
-    <p>DOS — the Dispatch Operating System. Open source under the
-    <a href="https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE">MIT license</a>.
+    <p>DOS — the Dispatch Operating System. Source-available under the
+    <a href="https://github.com/anthony-chaudhary/dos-kernel/blob/master/LICENSE">MITNC-1.0 license</a>.
     Install with <code>pip install dos-kernel</code> (the bare <code>dos</code> name on PyPI is an
     unrelated package).</p>
   </footer>
