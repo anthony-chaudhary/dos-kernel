@@ -1,5 +1,7 @@
 # dos-mcp — the DOS syscalls as an MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-anthony-chaudhary-dos-kernel-d017c6e2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-anthony-chaudhary-dos-kernel-d017c6e2)
+
 > The kernel is the part that doesn't believe the agents. This is how any
 > MCP-speaking agent reaches it.
 
